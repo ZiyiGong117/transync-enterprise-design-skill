@@ -1,0 +1,4 @@
+interface:
+  display_name: "Transync AI 企业后台设计"
+  short_description: "设计、实现和评审企业后台表格、弹窗、数据可视化与移动端入门引导"
+  default_prompt: "使用 $transync-rico-admin 检查这张企业后台截图，指出与定稿风格不一致的地方，并给出具体改法。"
